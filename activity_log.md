@@ -6,3 +6,4 @@
 - `2026-08-10 14:33:53 +0530` — clean up formatting
 - `2026-08-10 15:57:58 +0530` — fix off-by-one bug
 - `2026-08-10 16:44:28 +0530` — update active project links
+- `2026-08-10 17:17:43 +0530` — add benchmark notes
