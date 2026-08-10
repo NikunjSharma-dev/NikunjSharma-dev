@@ -3,3 +3,4 @@
 - `2026-08-10 12:47:36 +0530` — adjust logging output
 - `2026-08-10 13:34:53 +0530` — polish documentation notes
 - `2026-08-10 14:19:21 +0530` — update todo checklist
+- `2026-08-10 14:33:53 +0530` — clean up formatting
