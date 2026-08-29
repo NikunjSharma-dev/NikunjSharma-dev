@@ -9,3 +9,4 @@
 - `2026-08-10 17:17:43 +0530` — add benchmark notes
 - `2026-08-13 15:00:54 +0530` — clean up readme badges
 - `2026-08-29 16:46:15 +0530` — update active project links
+- `2026-08-29 17:17:08 +0530` — misc updates
