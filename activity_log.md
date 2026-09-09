@@ -11,3 +11,4 @@
 - `2026-08-29 16:46:15 +0530` — update active project links
 - `2026-08-29 17:17:08 +0530` — misc updates
 - `2026-08-29 17:42:41 +0530` — improve error messages
+- `2026-09-09 13:32:00 +0530` — misc updates
